@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Backlog Issue Opener",
+  "version": "1.0",
+  "description": "課題番号を入力してBacklogの課題を別タブで開くChrome拡張機能",
+  "permissions": ["storage", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Backlog Issue Opener"
+  },
+  "options_page": "options.html"
+}

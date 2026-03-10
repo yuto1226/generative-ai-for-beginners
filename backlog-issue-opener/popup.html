@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Backlog Issue Opener</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Backlog Issue Opener</h1>
+      <button id="settings-btn" title="設定を開く">&#9881;</button>
+    </header>
+
+    <div id="domains-container"></div>
+
+    <div id="no-domains" class="hidden">
+      <div class="empty-icon">&#128279;</div>
+      <p>ドメインが登録されていません。</p>
+      <p class="empty-sub">設定画面からBacklogのURLを追加してください。</p>
+      <button id="go-settings">設定を開く</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

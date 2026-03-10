@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Backlog Issue Opener - 設定</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Backlog Issue Opener &ndash; 設定</h1>
+    </header>
+
+    <main class="container">
+
+      <!-- Add domain section -->
+      <section class="card">
+        <h2>ドメインを追加</h2>
+        <div class="form-group">
+          <label for="domain-name">名前 <span class="required">*</span></label>
+          <input type="text" id="domain-name" placeholder="例: 開発プロジェクト" maxlength="80" />
+          <span class="hint">ポップアップに表示される識別名です。</span>
+        </div>
+        <div class="form-group">
+          <label for="domain-url">Backlog URL <span class="required">*</span></label>
+          <input type="text" id="domain-url" placeholder="例: https://yourspace.backlog.com" />
+          <span class="hint">スペースのトップURL（末尾のスラッシュは不要）。</span>
+        </div>
+        <button id="add-btn" class="btn btn-primary">&#43; 追加</button>
+        <div id="add-error" class="alert alert-error hidden"></div>
+        <div id="add-success" class="alert alert-success hidden"></div>
+      </section>
+
+      <!-- Domain list section -->
+      <section class="card">
+        <h2>登録済みドメイン</h2>
+        <div id="domains-list"></div>
+        <div id="no-domains-msg" class="empty-msg hidden">
+          <div class="empty-icon">&#128279;</div>
+          <p>ドメインが登録されていません。</p>
+          <p>上のフォームからBacklogスペースを追加してください。</p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Edit Modal -->
+  <div id="edit-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <h3 id="modal-title">ドメインを編集</h3>
+      <div class="form-group">
+        <label for="edit-name">名前 <span class="required">*</span></label>
+        <input type="text" id="edit-name" maxlength="80" />
+      </div>
+      <div class="form-group">
+        <label for="edit-url">Backlog URL <span class="required">*</span></label>
+        <input type="text" id="edit-url" />
+      </div>
+      <div id="edit-error" class="alert alert-error hidden"></div>
+      <div class="modal-actions">
+        <button id="edit-cancel" class="btn btn-secondary">キャンセル</button>
+        <button id="edit-save" class="btn btn-primary">保存</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

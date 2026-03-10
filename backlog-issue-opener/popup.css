@@ -1,0 +1,207 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 380px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif;
+  font-size: 14px;
+  background: #f0f4f9;
+  color: #202124;
+}
+
+header {
+  background: #1967d2;
+  color: white;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+h1 {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+#settings-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 4px 6px;
+  border-radius: 50%;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1;
+  transition: background 0.15s;
+}
+
+#settings-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+#domains-container {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Domain card */
+.domain-card {
+  background: white;
+  border-radius: 10px;
+  padding: 14px 16px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.domain-name {
+  font-weight: 700;
+  color: #1967d2;
+  font-size: 14px;
+  margin-bottom: 2px;
+}
+
+.domain-url {
+  color: #80868b;
+  font-size: 11px;
+  margin-bottom: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.search-row {
+  display: flex;
+  gap: 8px;
+}
+
+.issue-input {
+  flex: 1;
+  padding: 8px 11px;
+  border: 1.5px solid #dadce0;
+  border-radius: 6px;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  background: #fafafa;
+}
+
+.issue-input:focus {
+  border-color: #1967d2;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(25, 103, 210, 0.12);
+}
+
+.issue-input::placeholder {
+  color: #bdc1c6;
+}
+
+.search-btn {
+  padding: 8px 14px;
+  background: #1967d2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background 0.15s;
+  letter-spacing: 0.2px;
+}
+
+.search-btn:hover {
+  background: #1558b0;
+}
+
+.search-btn:active {
+  background: #0f4493;
+}
+
+.search-btn:disabled {
+  background: #9aa0a6;
+  cursor: not-allowed;
+}
+
+/* Status messages */
+.status-msg {
+  margin-top: 10px;
+  padding: 9px 12px;
+  border-radius: 7px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  display: none;
+  font-weight: 500;
+}
+
+.status-msg.error {
+  background: #fce8e6;
+  color: #c5221f;
+  border-left: 3px solid #d93025;
+  display: block;
+}
+
+.status-msg.loading {
+  background: #e8f0fe;
+  color: #1967d2;
+  display: block;
+}
+
+.status-msg.success {
+  background: #e6f4ea;
+  color: #137333;
+  border-left: 3px solid #34a853;
+  display: block;
+}
+
+/* Empty state */
+#no-domains {
+  text-align: center;
+  padding: 28px 20px 24px;
+  color: #5f6368;
+}
+
+.empty-icon {
+  font-size: 36px;
+  margin-bottom: 12px;
+  opacity: 0.6;
+}
+
+#no-domains p {
+  font-size: 14px;
+  font-weight: 500;
+  color: #3c4043;
+  margin-bottom: 6px;
+}
+
+.empty-sub {
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  color: #80868b !important;
+  margin-bottom: 16px !important;
+}
+
+#go-settings {
+  background: #1967d2;
+  color: white;
+  border: none;
+  padding: 9px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 0.15s;
+}
+
+#go-settings:hover {
+  background: #1558b0;
+}
+
+.hidden {
+  display: none;
+}
